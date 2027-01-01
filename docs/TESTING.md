@@ -22,6 +22,7 @@
 | Questions inside those tests | Every possible question of each kind has one right answer, for example 6,253 English to Bangla |
 | Unchecked words | In 300 questions for each mode and level, no mode except practice asked an unchecked word, and every level and topic still had enough questions |
 | All modes | 67 games: every mode, three boards, computer and friend, with restarts and a timeout. 0 errors |
+| Data sent | The signed Android app used no network data in its first 40 seconds online, while other apps on the emulator did |
 | Memory during that run | Stays between 17 and 24 MB of managed memory, no steady growth in three of four runs |
 | Screens | 26 pictures at each of 9 sizes, 360×640 to 1920×1200, both languages, both themes, larger text. No error and no button outside the screen. Repeated at 4 sizes after the last word update. A selection was checked by eye |
 | Online rules | 39 passed, 0 failed, on a local emulator |
