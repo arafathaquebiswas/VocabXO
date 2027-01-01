@@ -6,7 +6,7 @@ Tic-Tac-Toe where every square costs you an English word. Made for Bangla speake
 
 **[Play in your browser](https://arafathaquebiswas.github.io/VocabXO/)** · [Downloads](https://github.com/arafathaquebiswas/VocabXO/releases/latest)
 
-![Version](https://img.shields.io/badge/version-1.0.0-DD4B25) ![Words](https://img.shields.io/badge/words-6%2C253-0B8577) ![Code licence](https://img.shields.io/badge/code-all%20rights%20reserved-1B2A33) ![Word data licence](https://img.shields.io/badge/word%20data-CC%20BY--SA%204.0-F2B134)
+![Version](https://img.shields.io/badge/version-1.1.0-DD4B25) ![Words](https://img.shields.io/badge/words-7%2C314-0B8577) ![Code licence](https://img.shields.io/badge/code-all%20rights%20reserved-1B2A33) ![Word data licence](https://img.shields.io/badge/word%20data-CC%20BY--SA%204.0-F2B134)
 
 Pick a square and answer a question. A right answer places your mark. A wrong one shows the meaning, and your rival moves.
 
@@ -16,7 +16,7 @@ Pick a square and answer a question. A right answer places your mark. A wrong on
 
 - **Twelve modes:** classic, English to Bangla, Bangla to English, synonyms, antonyms, spelling, sentences, listening, mixed, daily, practice and timed.
 - **Three boards:** 3×3, 4×4 and 5×5, against three computer strengths or a friend on the same device.
-- **6,253 words** with Bangla meanings, definitions, pronunciation and examples. Games that count ask only the 2,909 whose Bangla comes from a published open dictionary. The other 3,344 are marked “Not checked” and appear only in practice and in the dictionary. See [how they were made and checked](docs/VOCABULARY.md).
+- **7,314 words** with Bangla meanings, definitions, pronunciation and examples. Games that count ask only the 2,381 whose Bangla comes from a published open dictionary. The other 4,933 are marked “Not checked” and appear only in practice and in the dictionary. See [how they were made and checked](docs/VOCABULARY.md).
 - **Learning:** spaced reviews, questions that follow your level, weak-word practice, saved words, daily goals, streaks and reports.
 - **Rewards:** XP, coins, badges, board and mark designs, daily and weekly goals. Nothing is sold.
 - **English and Bangla**, light and dark, larger text, phone to desktop, touch, mouse and keyboard.
@@ -28,10 +28,10 @@ Pick a square and answer a question. A right answer places your mark. A wrong on
 | Platform | Download | Built | Run |
 |---|---|:-:|---|
 | Play online (WebGL) | [Play](https://arafathaquebiswas.github.io/VocabXO/#play) | ✓ | Chrome |
-| Android APK | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.0.0/VocabXO-1.0.0-android.apk) | ✓ | Android 14 emulator |
-| Windows 64-bit | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.0.0/VocabXO-1.0.0-windows-x64.zip) | ✓ | Not tested |
-| macOS, Apple Silicon and Intel | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.0.0/VocabXO-1.0.0-macos-universal.zip) | ✓ | Apple M2, and Intel through Rosetta |
-| Linux 64-bit | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.0.0/VocabXO-1.0.0-linux-x64.tar.gz) | ✓ | Not tested |
+| Android APK | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.1.0/VocabXO-1.1.0-android.apk) | ✓ | Android 14 and 16 emulators |
+| Windows 64-bit | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.1.0/VocabXO-1.1.0-windows-x64.zip) | ✓ | Under Wine only, no real PC yet |
+| macOS, Apple Silicon and Intel | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.1.0/VocabXO-1.1.0-macos-universal.zip) | ✓ | Apple M2, and Intel through Rosetta |
+| Linux 64-bit | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.1.0/VocabXO-1.1.0-linux-x64.tar.gz) | ✓ | In a virtual machine only, no real PC yet |
 | Google Play | Not released yet | ✓ | – |
 | Apple App Store | Not released yet | No | – |
 | itch.io, Game Jolt, Unity Play | Not released yet | ✓ | – |
@@ -51,11 +51,11 @@ Keys: `1`–`4` answer, `1`–`9` choose a square on the 3×3 board, arrows and 
 
 ## Limits and plans
 
-- The word list has 6,253 entries. The goal is 10,000.
-- 3,344 Bangla meanings were prepared with AI help and wait for a check by a person. Even the other 2,909 can contain mistakes from their sources. Reports are very welcome.
-- Ranked results are calculated by the players' devices, so a determined cheat could falsify them. A server function would fix this.
+- The word list has 7,314 entries. The goal is 10,000.
+- 4,933 Bangla meanings were prepared with AI help and wait for a check by a person. Even the other 2,381 can contain mistakes from their sources. Reports are very welcome.
+- Ranked results are worked out again by the rules of the database, so a changed app cannot invent points. The rules cannot see whether a person or a program answers the questions, or whether one person plays with two accounts.
 - There is no iPhone version yet. It needs Xcode and an Apple Developer membership.
-- Next: reviewed words, a review by Bangla teachers, online play, then iPhone.
+- Next: a check of the words by Bangla teachers, more words, online play, then iPhone.
 
 ## Licence
 
