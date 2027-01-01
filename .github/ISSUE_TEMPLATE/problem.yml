@@ -1,0 +1,12 @@
+name: A problem in the game / খেলায় সমস্যা
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happened, and what did you expect? / কী হলো, কী হওয়ার কথা ছিল?" }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: "Device and version / ডিভাইস ও সংস্করণ", placeholder: "Windows 11, VocabXO 1.0.0" }
+    validations: { required: true }

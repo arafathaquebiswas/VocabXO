@@ -1,0 +1,12 @@
+name: A wrong word / ভুল শব্দ
+description: A meaning, definition, example or spelling is wrong
+labels: [word]
+body:
+  - type: input
+    id: word
+    attributes: { label: "Word / শব্দ" }
+    validations: { required: true }
+  - type: textarea
+    id: fix
+    attributes: { label: "What is wrong, and what is right? / কোথায় ভুল, সঠিকটি কী?" }
+    validations: { required: true }
