@@ -34,7 +34,9 @@ Pick a square and answer a question. A right answer places your mark. A wrong on
 | Linux 64-bit | [Download](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.0.0/VocabXO-1.0.0-linux-x64.tar.gz) | ✓ | Not tested |
 | Google Play | Not released yet | ✓ | – |
 | Apple App Store | Not released yet | No | – |
-| itch.io, Game Jolt, Unity Play | Not released yet | ✓ | – |
+| itch.io | Not released yet | ✓ | – |
+| Game Jolt | [Play / Download](https://gamejolt.com/games/VocabXO/1143541) | ✓ | Published; gameplay not verified |
+| Unity Play | [Play](https://play.unity.com/en/games/62178f5c-eeab-4c0a-aadb-61195386d1bd/vocabxo) | ✓ | Published; gameplay not verified |
 
 "Built" means that the file exists and was inspected. "Run" means that the game was started and played there. Details are in the [test report](docs/TESTING.md).
 
