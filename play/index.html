@@ -25,7 +25,7 @@ html,body{margin:0;height:100%;background:#FBF3E4;overflow:hidden;font-family:sy
   var s=document.createElement('script');s.src='Build/web.loader.js';
   s.onerror=function(){fail('The game could not be loaded. Check your connection and reload the page.');};
   s.onload=function(){
-    createUnityInstance(canvas,{dataUrl:'Build/web.data.unityweb',frameworkUrl:'Build/web.framework.js.unityweb',codeUrl:'Build/web.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:"Arafat Biswas",productName:"VocabXO",productVersion:"1.0.0",devicePixelRatio:Math.min(window.devicePixelRatio||1,2),showBanner:function(m,t){console[t==='error'?'error':'warn'](m);}},
+    createUnityInstance(canvas,{dataUrl:'Build/web.data.unityweb',frameworkUrl:'Build/web.framework.js.unityweb',codeUrl:'Build/web.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:"Arafat Biswas",productName:"VocabXO",productVersion:"1.1.0",devicePixelRatio:Math.min(window.devicePixelRatio||1,2),showBanner:function(m,t){console[t==='error'?'error':'warn'](m);}},
       function(p){bar.style.width=Math.round(p*100)+'%';}).then(function(u){window.vocabxo=u;load.style.display='none';canvas.focus();}).catch(function(e){console.error(e);fail('This browser could not start the game. Try a current version of Chrome, Edge, Firefox or Safari.');});
   };
   document.body.appendChild(s);
