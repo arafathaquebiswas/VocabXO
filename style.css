@@ -38,3 +38,13 @@ footer{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;p
 @media(max-width:620px){.top nav{gap:16px}.top nav a:not(.btn):not([href*=downloads]){display:none}.modes{grid-template-columns:1fr}.frame{margin-inline:-8px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width: 700px) {
+  .down thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .down, .down tbody { display: block; min-width: 0; }
+  .down tr { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; align-items: center; }
+  .down tr > * { border: 0; padding: 2px 0; }
+  .down tr { padding-block: 10px; border-bottom: 2px solid var(--wood); }
+  .down td:nth-child(2) { grid-column: 1; grid-row: 2; }
+  .down td:nth-child(3) { display: none; }
+  .down td:nth-child(4) { grid-column: 2; grid-row: 1 / 3; }
+}
