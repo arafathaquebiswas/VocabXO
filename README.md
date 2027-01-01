@@ -88,7 +88,7 @@ Latest release: **[v1.0.0 — 1 January 2027](https://github.com/arafathaquebisw
 | Game Jolt | [Play / Download](https://gamejolt.com/games/VocabXO/1143541) | Published | Listing and files verified; gameplay not verified |
 | Unity Play | [Play online](https://play.unity.com/en/games/62178f5c-eeab-4c0a-aadb-61195386d1bd/vocabxo) | Published | Listing verified; gameplay not verified |
 | Google Play | — | Store listing prepared; not released | Closed test pending |
-| itch.io | — | Not released | — |
+| itch.io | [Play online](https://arafathaquebiswas.itch.io/vocabxo) | Listing created | WebGL loads in owner preview; public access and complete gameplay not independently verified |
 | Apple App Store | — | Not released | iOS build unavailable |
 
 [All release files](https://github.com/arafathaquebiswas/VocabXO/releases/latest) · [SHA-256 checksums](https://github.com/arafathaquebiswas/VocabXO/releases/download/v1.0.0/SHA256SUMS) · [Changelog](CHANGELOG.md)
@@ -151,7 +151,7 @@ The following results are documented for version 1.0.0; automated tests were run
 | WebGL | Chrome match, controls and progress persistence |
 | macOS | Packaged app launched on M2 and through Rosetta |
 
-Real Android devices, native Windows and native Linux gameplay remain untested. The macOS full gameplay test used the development build, not all released platform packages. Browser gameplay on the two external public hosts has not been independently verified.
+Real Android devices, native Windows and native Linux gameplay remain untested. The macOS full gameplay test used the development build, not all released platform packages. Full browser gameplay on Game Jolt, Unity Play and itch.io has not been independently verified.
 
 [Full platform and test report](docs/TESTING.md).
 
